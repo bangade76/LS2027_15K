@@ -10,11 +10,15 @@
         <cmt>KM 2,5</cmt>
         <desc>KM 2,5</desc>
     </wpt>
-    <wpt lat="-6.562355182511212" lon="106.92371847575987">
-        <ele>261.09495710375325</ele>
+    <wpt lat="-6.562359" lon="106.923447">
+        <ele>264.25065980160133</ele>
         <name>WS 2 | CP | Warung Andri</name>
         <cmt>KM 10,5</cmt>
         <desc>KM 10,5</desc>
+    </wpt>
+    <wpt lat="-6.57219251816548" lon="106.89493656518852">
+        <ele>247.61671152873896</ele>
+        <name>START&amp;FINIAH</name>
     </wpt>
     <trk>
         <name>LS_15KM</name>
